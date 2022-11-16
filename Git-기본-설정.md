@@ -28,3 +28,29 @@ $ git config --global core.editor "code --wait"
 ```bash
 $ cat ~/.gitconfig
 ```
+
+---
+
+### 깃 단축기 설정 (.gitconfig)
+```bash
+[alias]
+	last = log -1
+	cf = config
+	cfg = config --global
+	ci = commit
+	co = checkout
+	br = branch
+	st = status
+	sts = status -s
+	sh = show
+	sw = switch
+
+	lg = log
+	lg1 = log --oneline
+	lgg = log --graph
+	lgg1 = log --graph --oneline
+	lga = log --all
+	lg1a = log --oneline --all
+	lgga = log --graph --all
+	lgg1a = lgg1 --all
+```
