@@ -6,9 +6,3 @@
 + [국내 오픈소스소프트웨어 포털](https://www.oss.kr/)
 
 + [오픈소스 SW 현황](https://www.egovframe.go.kr/home/sub.do?menuNo=13)
-
-
-
------------
-
->> 참고용 << 
